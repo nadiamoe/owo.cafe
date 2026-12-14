@@ -1,4 +1,4 @@
 # We don't patch or otherwise modify the streaming API. This is just for uniformity and avoid image drift.
 # CI/CD greps the following line to figure out the image build tag. Keep it as it is, including quotes.
-ARG MASTODON_VERSION="v4.7.8@sha256:1718db919c8d5a732554c997fd6bd1b611d1a6a78d34c07c45733a90b227dd8e"
+ARG MASTODON_VERSION="v4.7.9@sha256:6d57870546e4cdb55596999e7ef2c5fd87d9a1b659434c53b74b5754cdb47773"
 FROM ghcr.io/mastodon/mastodon-streaming:${MASTODON_VERSION} AS mastodon

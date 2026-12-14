@@ -1,5 +1,5 @@
 # CI/CD greps the following line to figure out the image build tag. Keep it as it is, including quotes.
-ARG MASTODON_VERSION="v4.7.8@sha256:58a8d316a318dca5e04d56282330c98a7098e899327768b2b1365670761dfd29"
+ARG MASTODON_VERSION="v4.7.9@sha256:a032986091b7affc0961bfd5e71c123150bdfa658e400c964ee1b13819a9cf2c"
 FROM ghcr.io/mastodon/mastodon:${MASTODON_VERSION} AS mastodon
 
 FROM mastodon AS patcher
